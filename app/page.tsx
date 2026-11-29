@@ -1,69 +1,181 @@
-import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="pagina">
+
+      <header className="topo">
+        <div className="logo">
+          <span>⌂</span> Casa Inteligente
+        </div>
+        <span className="identificacao">
+          Projeto acadêmico
+        </span>
+      </header>
+
+      <section className="apresentacao">
+        <span className="etiqueta">
+          AUTOMAÇÃO RESIDENCIAL COM ARDUINO
+        </span>
+
+        <h1>
+          CASA <span>INTELIGENTE</span>
+        </h1>
+
+        <p>
+          Tecnologia e inovação trabalhando juntas
+          para transformar tarefas simples do cotidiano.
+        </p>
+
+        <a href="/painel" className="botao-painel-inicial">
+  Acessar painel de controle →
+        </a>
+      </section>
+
+      <section className="conteudo">
+
+        <article className="bloco">
+          <div className="titulo">
+            <span>01</span>
+            <h2>Sobre o projeto</h2>
+          </div>
+
+          <p>
+            Nosso projeto consiste no desenvolvimento de
+            um modelo de casa inteligente utilizando
+            Arduino e sensores de proximidade. A proposta
+            é demonstrar como a tecnologia pode ser
+            aplicada na automação residencial, permitindo
+            que algumas atividades aconteçam de maneira
+            automática, sem a necessidade de comandos
+            manuais.
           </p>
+        </article>
+
+        <article className="bloco">
+          <div className="titulo">
+            <span>02</span>
+            <h2>Objetivo</h2>
+          </div>
+
+          <p>
+            O principal objetivo é desenvolver um sistema
+            capaz de identificar a aproximação de pessoas
+            e executar ações automaticamente. Com isso,
+            buscamos demonstrar o funcionamento da
+            automação por meio da integração entre
+            sensores, programação e componentes
+            eletrônicos, utilizando o Arduino como
+            controlador principal.
+          </p>
+        </article>
+
+        <article className="bloco">
+          <div className="titulo">
+            <span>03</span>
+            <h2>Como funciona?</h2>
+          </div>
+
+          <p>
+            O funcionamento acontece por meio de sensores
+            de proximidade, que identificam quando uma
+            pessoa se aproxima de determinada área.
+            Essas informações são enviadas ao Arduino,
+            que processa os sinais recebidos e controla
+            os dispositivos responsáveis pelas ações
+            automáticas da casa.
+          </p>
+        </article>
+
+        <div className="funcionalidades">
+
+          <div className="funcao">
+            <div className="icone">🚪</div>
+            <h3>Porta automática</h3>
+            <p>
+              Quando uma pessoa se aproxima da entrada,
+              o sensor detecta sua presença e envia
+              um sinal ao Arduino. A placa aciona o
+              mecanismo responsável pela abertura
+              automática da porta.
+            </p>
+          </div>
+
+          <div className="funcao">
+            <div className="icone">💡</div>
+            <h3>Iluminação automática</h3>
+            <p>
+              O sistema identifica a aproximação de
+              uma pessoa e envia essa informação ao
+              Arduino, que realiza o acionamento
+              automático das luzes.
+            </p>
+          </div>
+
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+        <article className="bloco">
+          <div className="titulo">
+            <span>04</span>
+            <h2>Componentes utilizados</h2>
+          </div>
+
+          <p>
+            Para a construção do projeto, utilizamos
+            o Arduino, responsável pelo processamento
+            das informações, sensores de proximidade,
+            que identificam a presença de pessoas,
+            além dos componentes eletrônicos necessários
+            para controlar a porta e as luzes.
+          </p>
+
+          <div className="lista-componentes">
+            <span>Arduino</span>
+            <span>Sensores de proximidade</span>
+            <span>Componentes eletrônicos</span>
+            <span>Sistema de iluminação</span>
+            <span>Mecanismo da porta</span>
+          </div>
+        </article>
+
+        <article className="bloco">
+          <div className="titulo">
+            <span>05</span>
+            <h2>Importância do projeto</h2>
+          </div>
+
+          <p>
+            A automação residencial demonstra como
+            a tecnologia pode facilitar atividades
+            do dia a dia. Por meio deste projeto,
+            podemos compreender melhor a utilização
+            da eletrônica e da programação na criação
+            de sistemas automatizados, desenvolvendo
+            soluções que oferecem praticidade e
+            inovação.
+          </p>
+        </article>
+
+        <section className="conclusao">
+          <span>✦</span>
+          <h2>Conclusão</h2>
+
+          <p>
+            Com este trabalho, buscamos mostrar que
+            a tecnologia pode ser utilizada para
+            transformar ambientes e facilitar tarefas
+            cotidianas. Através do Arduino e dos
+            sensores de proximidade, conseguimos
+            demonstrar na prática alguns conceitos
+            importantes da automação residencial.
+          </p>
+        </section>
+
+      </section>
+
+      <footer>
+        <p>Casa Inteligente | Projeto de Automação com Arduino</p>
+        <span>© 2026 - Todos os direitos reservados</span>      </footer>
+
+    </main>
   );
 }
