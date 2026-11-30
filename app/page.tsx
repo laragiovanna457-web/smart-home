@@ -155,6 +155,29 @@ export default function Home() {
           </p>
         </article>
 
+                <article className="bloco">
+          <div className="titulo">
+            <span>06</span>
+            <h2>Relação com a Física</h2>
+          </div>
+
+          <p>
+            Nosso projeto também está relacionado à Física,
+            principalmente aos conceitos de energia, eletricidade
+            e transformação de energia. Os sensores utilizam
+            fenômenos físicos para identificar a aproximação
+            de pessoas e enviar sinais elétricos ao Arduino.
+            A placa processa essas informações e controla os
+            dispositivos. Na iluminação, ocorre a transformação
+            de energia elétrica em energia luminosa e térmica.
+            Já no mecanismo da porta, a energia elétrica é
+            transformada em movimento mecânico. Dessa forma,
+            o projeto demonstra como os conceitos da Física
+            estão presentes em tecnologias utilizadas no
+            cotidiano.
+          </p>
+        </article>
+
         <section className="conclusao">
           <span>✦</span>
           <h2>Conclusão</h2>
